@@ -31,10 +31,7 @@ class MigrationManager:
     def __init__(self, migration_config, engine=None):
         warnings.warn(
             'oslo_db.sqlalchemy.migration_cli.manager.MigrationManager is '
-            'deprecated for removal in version 8.3.0. Support for '
-            'sqlalchemy-migrate and with it the migration manager is '
-            'deprecated for removal; consider migrating to and using alembic '
-            'directly',
+            'deprecated for removal. Use Alembic directly.',
             DeprecationWarning,
             stacklevel=2,
         )
