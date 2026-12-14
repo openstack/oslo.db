@@ -488,11 +488,7 @@ def handler(context):
                         if isinstance(dbe, exception.DBConnectionError):
                             context.is_disconnect = True
 
-                            # new in 2.0.5
-                            if (
-                                hasattr(context, "is_pre_ping") and
-                                context.is_pre_ping
-                            ):
+                            if context.is_pre_ping:
                                 # if this is a pre-ping, need to
                                 # integrate with the built
                                 # in pre-ping handler that doesnt know
